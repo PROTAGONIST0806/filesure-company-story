@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> filesure-company-story@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /workspace/scratch/d5e0191068cc/filesure-company-story
+
+ ✓ src/tests/engine.test.ts (29 tests) 58ms
+ ✓ src/tests/edgeCases.test.ts (49 tests) 119ms
+ ✓ src/tests/presentation.test.ts (8 tests) 17ms
+
+ Test Files  3 passed (3)
+      Tests  86 passed (86)
+   Start at  16:05:41
+   Duration  1.40s (transform 762ms, setup 0ms, collect 2.10s, tests 193ms, environment 1ms, prepare 563ms)
+

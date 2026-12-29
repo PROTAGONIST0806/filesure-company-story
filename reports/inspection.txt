@@ -1,0 +1,32 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> filesure-company-story@0.1.0 inspect
+> vite-node scripts/inspect.ts
+
+Tarangini Packaging Private Limited | ok
+Source records: 19
+┌─────────┬───────────┬────────────┬─────────┬───────────────┬───────────────────────┬───────────────┬───────────────────────────────────────────────────────────────────────┬───────────────┐
+│ (index) │ FY        │ status     │ filing  │ Revenue (₹ L) │ Reported profit (₹ L) │ Revenue YoY   │ Profit YoY                                                            │ Profit margin │
+├─────────┼───────────┼────────────┼─────────┼───────────────┼───────────────────────┼───────────────┼───────────────────────────────────────────────────────────────────────┼───────────────┤
+│ 0       │ '2016-17' │ 'reported' │ 'S1014' │ '18.40'       │ '-3.10'               │ 'Unavailable' │ 'Current or immediately preceding financial year amount unavailable.' │ '-16.85%'     │
+│ 1       │ '2017-18' │ 'reported' │ 'S1042' │ '96.40'       │ '4.10'                │ '423.91%'     │ 'Turned profitable.'                                                  │ '4.25%'       │
+│ 2       │ '2018-19' │ 'reported' │ 'S1081' │ '214.70'      │ '18.20'               │ '122.72%'     │ '343.90%'                                                             │ '8.48%'       │
+│ 3       │ '2019-20' │ 'reported' │ 'S1129' │ '198.30'      │ '-22.60'              │ '-7.64%'      │ 'Turned loss-making.'                                                 │ '-11.40%'     │
+│ 4       │ '2020-21' │ 'missing'  │ '—'     │ '—'           │ '—'                   │ 'Unavailable' │ 'Current or immediately preceding financial year amount unavailable.' │ 'Unavailable' │
+│ 5       │ '2021-22' │ 'reported' │ 'S1171' │ '412.90'      │ '29.80'               │ 'Unavailable' │ 'Current or immediately preceding financial year amount unavailable.' │ '7.22%'       │
+│ 6       │ '2022-23' │ 'reported' │ 'S1204' │ '638.00'      │ '54.00'               │ '54.52%'      │ '81.21%'                                                              │ '8.46%'       │
+│ 7       │ '2023-24' │ 'reported' │ 'S1239' │ '8.91'        │ '0.77'                │ '-98.60%'     │ '-98.57%'                                                             │ '8.64%'       │
+│ 8       │ '2024-25' │ 'reported' │ 'S1266' │ '1124.60'     │ '102.30'              │ '12521.77%'   │ '13185.71%'                                                           │ '9.10%'       │
+└─────────┴───────────┴────────────┴─────────┴───────────────┴───────────────────────┴───────────────┴───────────────────────────────────────────────────────────────────────┴───────────────┘
+Issues:
+[information] normalized_date: Filing date represented in a different format. S1081@6
+[confirmed] duplicate_filing: Equivalent copies share a filing ID: S1081 S1081@6, S1081@7
+[confirmed] accounts_revision: 2021-22: explicit later revision selected. S1166@12, S1171@13
+[confirmed] missing_accounts: 2020-21: accounts unavailable in the supplied dataset. S1129@9, S1166@12
+[confirmed] unsorted_filings: Filing dates are not in chronological input order. S1129@9, S1130@10, S1131@11, S1190@14
+[information] mixed_units: Accounts use multiple supported monetary units. S1014@1, S1042@3, S1081@6, S1081@7, S1129@9, S1166@12, S1171@13, S1204@15, S1239@17, S1266@18
+[suspected] loan_chronology: A repayment filing predates a registration filing with matching lender and amount. S1190@14, S1102@8
+[suspected] extreme_revenue_change: 2022-23 → 2023-24: extreme reported revenue change. S1204@15, S1239@17
+[suspected] extreme_revenue_change: 2023-24 → 2024-25: extreme reported revenue change. S1239@17, S1266@18
+[suspected] suspected_unit_anomaly: 2023-24: extreme change and reversal with similar reported profit margins. S1204@15, S1239@17, S1266@18
+Full calculations, raw records and decisions written to reports/processed-results.json

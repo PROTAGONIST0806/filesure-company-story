@@ -1,0 +1,1975 @@
+{
+  "status": "ok",
+  "company": "Tarangini Packaging Private Limited",
+  "note": "This company and every figure are made up.",
+  "raw": {
+    "note": "This company and every figure are made up.",
+    "company": "Tarangini Packaging Private Limited",
+    "filings": [
+      {
+        "id": "S1001",
+        "form": "Incorporation",
+        "filed": "2016-07-11",
+        "financial_year": null,
+        "directors": [
+          "Meera Joshi",
+          "Arvind Rao"
+        ],
+        "capital_inr": 100000
+      },
+      {
+        "id": "S1014",
+        "form": "Accounts",
+        "filed": "2017-10-28",
+        "financial_year": "2016-17",
+        "unit": "rupees",
+        "revenue": 1840000,
+        "profit": -310000
+      },
+      {
+        "id": "S1015",
+        "form": "Annual return",
+        "filed": "2017-11-26",
+        "financial_year": "2016-17",
+        "shareholders": 2
+      },
+      {
+        "id": "S1042",
+        "form": "Accounts",
+        "filed": "2018-10-30",
+        "financial_year": "2017-18",
+        "unit": "lakhs",
+        "revenue": 96.4,
+        "profit": 4.1
+      },
+      {
+        "id": "S1043",
+        "form": "Annual return",
+        "filed": "2018-11-29",
+        "financial_year": "2017-18",
+        "shareholders": 2
+      },
+      {
+        "id": "S1077",
+        "form": "Share allotment",
+        "filed": "2019-02-15",
+        "financial_year": null,
+        "shares": 15000,
+        "raised_inr": 4500000
+      },
+      {
+        "id": "S1081",
+        "form": "Accounts",
+        "filed": "29/10/2019",
+        "financial_year": "2018-19",
+        "unit": "lakhs",
+        "revenue": 214.7,
+        "profit": 18.2
+      },
+      {
+        "id": "S1081",
+        "form": "Accounts",
+        "filed": "2019-10-29",
+        "financial_year": "2018-19",
+        "unit": "lakhs",
+        "revenue": 214.7,
+        "profit": 18.2
+      },
+      {
+        "id": "S1102",
+        "form": "Loan registered",
+        "filed": "2020-01-20",
+        "financial_year": null,
+        "lender": "Sample Bank",
+        "amount_inr": 12000000
+      },
+      {
+        "id": "S1129",
+        "form": "Accounts",
+        "filed": "2021-01-12",
+        "financial_year": "2019-20",
+        "unit": "lakhs",
+        "revenue": 198.3,
+        "profit": -22.6
+      },
+      {
+        "id": "S1130",
+        "form": "Director left",
+        "filed": "2020-12-02",
+        "financial_year": null,
+        "name": "Arvind Rao"
+      },
+      {
+        "id": "S1131",
+        "form": "Director joined",
+        "filed": "2020-12-02",
+        "financial_year": null,
+        "name": "Farah Khan"
+      },
+      {
+        "id": "S1166",
+        "form": "Accounts",
+        "filed": "2022-10-27",
+        "financial_year": "2021-22",
+        "unit": "lakhs",
+        "revenue": 402.9,
+        "profit": 31.5
+      },
+      {
+        "id": "S1171",
+        "form": "Accounts",
+        "filed": "2022-12-15",
+        "financial_year": "2021-22",
+        "unit": "lakhs",
+        "revenue": 412.9,
+        "profit": 29.8,
+        "note": "Revised"
+      },
+      {
+        "id": "S1190",
+        "form": "Loan repaid",
+        "filed": "2019-06-30",
+        "financial_year": null,
+        "lender": "Sample Bank",
+        "amount_inr": 12000000
+      },
+      {
+        "id": "S1204",
+        "form": "Accounts",
+        "filed": "2023-10-29",
+        "financial_year": "2022-23",
+        "unit": "crores",
+        "revenue": 6.38,
+        "profit": 0.54
+      },
+      {
+        "id": "S1205",
+        "form": "Annual return",
+        "filed": "2023-11-28",
+        "financial_year": "2022-23",
+        "shareholders": 5
+      },
+      {
+        "id": "S1239",
+        "form": "Accounts",
+        "filed": "2024-10-30",
+        "financial_year": "2023-24",
+        "unit": "lakhs",
+        "revenue": 8.91,
+        "profit": 0.77
+      },
+      {
+        "id": "S1266",
+        "form": "Accounts",
+        "filed": "2025-10-30",
+        "financial_year": "2024-25",
+        "unit": "lakhs",
+        "revenue": 1124.6,
+        "profit": 102.3
+      }
+    ]
+  },
+  "records": [
+    {
+      "source": {
+        "index": 0,
+        "id": "S1001"
+      },
+      "raw": {
+        "id": "S1001",
+        "form": "Incorporation",
+        "filed": "2016-07-11",
+        "financial_year": null,
+        "directors": [
+          "Meera Joshi",
+          "Arvind Rao"
+        ],
+        "capital_inr": 100000
+      },
+      "form": "incorporation",
+      "filed": "2016-07-11",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 1,
+        "id": "S1014"
+      },
+      "raw": {
+        "id": "S1014",
+        "form": "Accounts",
+        "filed": "2017-10-28",
+        "financial_year": "2016-17",
+        "unit": "rupees",
+        "revenue": 1840000,
+        "profit": -310000
+      },
+      "form": "accounts",
+      "filed": "2017-10-28",
+      "financialYear": {
+        "start": 2016,
+        "label": "2016-17"
+      },
+      "unit": "rupees",
+      "revenueINR": 1840000,
+      "reportedProfitINR": -310000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 2,
+        "id": "S1015"
+      },
+      "raw": {
+        "id": "S1015",
+        "form": "Annual return",
+        "filed": "2017-11-26",
+        "financial_year": "2016-17",
+        "shareholders": 2
+      },
+      "form": "annual return",
+      "filed": "2017-11-26",
+      "financialYear": {
+        "start": 2016,
+        "label": "2016-17"
+      },
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 3,
+        "id": "S1042"
+      },
+      "raw": {
+        "id": "S1042",
+        "form": "Accounts",
+        "filed": "2018-10-30",
+        "financial_year": "2017-18",
+        "unit": "lakhs",
+        "revenue": 96.4,
+        "profit": 4.1
+      },
+      "form": "accounts",
+      "filed": "2018-10-30",
+      "financialYear": {
+        "start": 2017,
+        "label": "2017-18"
+      },
+      "unit": "lakhs",
+      "revenueINR": 9640000,
+      "reportedProfitINR": 410000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 4,
+        "id": "S1043"
+      },
+      "raw": {
+        "id": "S1043",
+        "form": "Annual return",
+        "filed": "2018-11-29",
+        "financial_year": "2017-18",
+        "shareholders": 2
+      },
+      "form": "annual return",
+      "filed": "2018-11-29",
+      "financialYear": {
+        "start": 2017,
+        "label": "2017-18"
+      },
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 5,
+        "id": "S1077"
+      },
+      "raw": {
+        "id": "S1077",
+        "form": "Share allotment",
+        "filed": "2019-02-15",
+        "financial_year": null,
+        "shares": 15000,
+        "raised_inr": 4500000
+      },
+      "form": "share allotment",
+      "filed": "2019-02-15",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 6,
+        "id": "S1081"
+      },
+      "raw": {
+        "id": "S1081",
+        "form": "Accounts",
+        "filed": "29/10/2019",
+        "financial_year": "2018-19",
+        "unit": "lakhs",
+        "revenue": 214.7,
+        "profit": 18.2
+      },
+      "form": "accounts",
+      "filed": "2019-10-29",
+      "financialYear": {
+        "start": 2018,
+        "label": "2018-19"
+      },
+      "unit": "lakhs",
+      "revenueINR": 21470000,
+      "reportedProfitINR": 1820000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 7,
+        "id": "S1081"
+      },
+      "raw": {
+        "id": "S1081",
+        "form": "Accounts",
+        "filed": "2019-10-29",
+        "financial_year": "2018-19",
+        "unit": "lakhs",
+        "revenue": 214.7,
+        "profit": 18.2
+      },
+      "form": "accounts",
+      "filed": "2019-10-29",
+      "financialYear": {
+        "start": 2018,
+        "label": "2018-19"
+      },
+      "unit": "lakhs",
+      "revenueINR": 21470000,
+      "reportedProfitINR": 1820000,
+      "revised": false,
+      "disposition": "duplicate",
+      "decision": "Equivalent normalized content and same filing ID; counted once.",
+      "related": [
+        {
+          "index": 6,
+          "id": "S1081"
+        }
+      ]
+    },
+    {
+      "source": {
+        "index": 8,
+        "id": "S1102"
+      },
+      "raw": {
+        "id": "S1102",
+        "form": "Loan registered",
+        "filed": "2020-01-20",
+        "financial_year": null,
+        "lender": "Sample Bank",
+        "amount_inr": 12000000
+      },
+      "form": "loan registered",
+      "filed": "2020-01-20",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 9,
+        "id": "S1129"
+      },
+      "raw": {
+        "id": "S1129",
+        "form": "Accounts",
+        "filed": "2021-01-12",
+        "financial_year": "2019-20",
+        "unit": "lakhs",
+        "revenue": 198.3,
+        "profit": -22.6
+      },
+      "form": "accounts",
+      "filed": "2021-01-12",
+      "financialYear": {
+        "start": 2019,
+        "label": "2019-20"
+      },
+      "unit": "lakhs",
+      "revenueINR": 19830000,
+      "reportedProfitINR": -2260000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 10,
+        "id": "S1130"
+      },
+      "raw": {
+        "id": "S1130",
+        "form": "Director left",
+        "filed": "2020-12-02",
+        "financial_year": null,
+        "name": "Arvind Rao"
+      },
+      "form": "director left",
+      "filed": "2020-12-02",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 11,
+        "id": "S1131"
+      },
+      "raw": {
+        "id": "S1131",
+        "form": "Director joined",
+        "filed": "2020-12-02",
+        "financial_year": null,
+        "name": "Farah Khan"
+      },
+      "form": "director joined",
+      "filed": "2020-12-02",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 12,
+        "id": "S1166"
+      },
+      "raw": {
+        "id": "S1166",
+        "form": "Accounts",
+        "filed": "2022-10-27",
+        "financial_year": "2021-22",
+        "unit": "lakhs",
+        "revenue": 402.9,
+        "profit": 31.5
+      },
+      "form": "accounts",
+      "filed": "2022-10-27",
+      "financialYear": {
+        "start": 2021,
+        "label": "2021-22"
+      },
+      "unit": "lakhs",
+      "revenueINR": 40290000,
+      "reportedProfitINR": 3150000,
+      "revised": false,
+      "disposition": "superseded",
+      "decision": "Superseded by explicitly revised, later accounts.",
+      "related": [
+        {
+          "index": 13,
+          "id": "S1171"
+        }
+      ]
+    },
+    {
+      "source": {
+        "index": 13,
+        "id": "S1171"
+      },
+      "raw": {
+        "id": "S1171",
+        "form": "Accounts",
+        "filed": "2022-12-15",
+        "financial_year": "2021-22",
+        "unit": "lakhs",
+        "revenue": 412.9,
+        "profit": 29.8,
+        "note": "Revised"
+      },
+      "form": "accounts",
+      "filed": "2022-12-15",
+      "financialYear": {
+        "start": 2021,
+        "label": "2021-22"
+      },
+      "unit": "lakhs",
+      "revenueINR": 41290000,
+      "reportedProfitINR": 2980000,
+      "revised": true,
+      "disposition": "selected",
+      "decision": "Explicitly revised filing is later than all other distinct accounts.",
+      "related": [
+        {
+          "index": 12,
+          "id": "S1166"
+        }
+      ]
+    },
+    {
+      "source": {
+        "index": 14,
+        "id": "S1190"
+      },
+      "raw": {
+        "id": "S1190",
+        "form": "Loan repaid",
+        "filed": "2019-06-30",
+        "financial_year": null,
+        "lender": "Sample Bank",
+        "amount_inr": 12000000
+      },
+      "form": "loan repaid",
+      "filed": "2019-06-30",
+      "financialYear": null,
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 15,
+        "id": "S1204"
+      },
+      "raw": {
+        "id": "S1204",
+        "form": "Accounts",
+        "filed": "2023-10-29",
+        "financial_year": "2022-23",
+        "unit": "crores",
+        "revenue": 6.38,
+        "profit": 0.54
+      },
+      "form": "accounts",
+      "filed": "2023-10-29",
+      "financialYear": {
+        "start": 2022,
+        "label": "2022-23"
+      },
+      "unit": "crores",
+      "revenueINR": 63800000,
+      "reportedProfitINR": 5400000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 16,
+        "id": "S1205"
+      },
+      "raw": {
+        "id": "S1205",
+        "form": "Annual return",
+        "filed": "2023-11-28",
+        "financial_year": "2022-23",
+        "shareholders": 5
+      },
+      "form": "annual return",
+      "filed": "2023-11-28",
+      "financialYear": {
+        "start": 2022,
+        "label": "2022-23"
+      },
+      "unit": null,
+      "revenueINR": null,
+      "reportedProfitINR": null,
+      "revised": false,
+      "disposition": "available",
+      "decision": "Available for processing.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 17,
+        "id": "S1239"
+      },
+      "raw": {
+        "id": "S1239",
+        "form": "Accounts",
+        "filed": "2024-10-30",
+        "financial_year": "2023-24",
+        "unit": "lakhs",
+        "revenue": 8.91,
+        "profit": 0.77
+      },
+      "form": "accounts",
+      "filed": "2024-10-30",
+      "financialYear": {
+        "start": 2023,
+        "label": "2023-24"
+      },
+      "unit": "lakhs",
+      "revenueINR": 891000,
+      "reportedProfitINR": 77000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    },
+    {
+      "source": {
+        "index": 18,
+        "id": "S1266"
+      },
+      "raw": {
+        "id": "S1266",
+        "form": "Accounts",
+        "filed": "2025-10-30",
+        "financial_year": "2024-25",
+        "unit": "lakhs",
+        "revenue": 1124.6,
+        "profit": 102.3
+      },
+      "form": "accounts",
+      "filed": "2025-10-30",
+      "financialYear": {
+        "start": 2024,
+        "label": "2024-25"
+      },
+      "unit": "lakhs",
+      "revenueINR": 112460000,
+      "reportedProfitINR": 10230000,
+      "revised": false,
+      "disposition": "selected",
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "related": []
+    }
+  ],
+  "years": [
+    {
+      "year": {
+        "start": 2016,
+        "label": "2016-17"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 1,
+        "id": "S1014"
+      },
+      "candidates": [
+        {
+          "index": 1,
+          "id": "S1014"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 1840000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 1840000,
+          "unitMultiplier": 1
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": -310000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": -310000,
+          "unitMultiplier": 1
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": -16.847826086956523,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 1840000,
+          "reportedProfit": -310000
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 1840000,
+          "previous": null
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": -310000,
+          "previous": null
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2017,
+        "label": "2017-18"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 3,
+        "id": "S1042"
+      },
+      "candidates": [
+        {
+          "index": 3,
+          "id": "S1042"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 9640000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 96.4,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 3,
+            "id": "S1042"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": 410000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 4.1,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 3,
+            "id": "S1042"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": 4.253112033195021,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 9640000,
+          "reportedProfit": 410000
+        },
+        "sources": [
+          {
+            "index": 3,
+            "id": "S1042"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": 423.9130434782608,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 9640000,
+          "previous": 1840000
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          },
+          {
+            "index": 3,
+            "id": "S1042"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": null,
+        "status": "transition",
+        "reason": "Turned profitable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 410000,
+          "previous": -310000
+        },
+        "sources": [
+          {
+            "index": 1,
+            "id": "S1014"
+          },
+          {
+            "index": 3,
+            "id": "S1042"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2018,
+        "label": "2018-19"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 6,
+        "id": "S1081"
+      },
+      "candidates": [
+        {
+          "index": 6,
+          "id": "S1081"
+        },
+        {
+          "index": 7,
+          "id": "S1081"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 21470000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 214.7,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 6,
+            "id": "S1081"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": 1820000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 18.2,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 6,
+            "id": "S1081"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": 8.476944573823939,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 21470000,
+          "reportedProfit": 1820000
+        },
+        "sources": [
+          {
+            "index": 6,
+            "id": "S1081"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": 122.71784232365147,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 21470000,
+          "previous": 9640000
+        },
+        "sources": [
+          {
+            "index": 3,
+            "id": "S1042"
+          },
+          {
+            "index": 6,
+            "id": "S1081"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": 343.9024390243902,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 1820000,
+          "previous": 410000
+        },
+        "sources": [
+          {
+            "index": 3,
+            "id": "S1042"
+          },
+          {
+            "index": 6,
+            "id": "S1081"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2019,
+        "label": "2019-20"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 9,
+        "id": "S1129"
+      },
+      "candidates": [
+        {
+          "index": 9,
+          "id": "S1129"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 19830000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 198.3,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": -2260000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": -22.6,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": -11.396873424104893,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 19830000,
+          "reportedProfit": -2260000
+        },
+        "sources": [
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": -7.638565440149045,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 19830000,
+          "previous": 21470000
+        },
+        "sources": [
+          {
+            "index": 6,
+            "id": "S1081"
+          },
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": null,
+        "status": "transition",
+        "reason": "Turned loss-making.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": -2260000,
+          "previous": 1820000
+        },
+        "sources": [
+          {
+            "index": 6,
+            "id": "S1081"
+          },
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2020,
+        "label": "2020-21"
+      },
+      "status": "missing",
+      "selected": null,
+      "candidates": [],
+      "decision": "No identifiable accounts filing for this financial year in the dataset.",
+      "revenue": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "No identifiable accounts filing for this financial year in the dataset.",
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": null,
+          "unitMultiplier": null
+        },
+        "sources": [],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "No identifiable accounts filing for this financial year in the dataset.",
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": null,
+          "unitMultiplier": null
+        },
+        "sources": [],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Revenue or reported profit unavailable.",
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": null,
+          "reportedProfit": null
+        },
+        "sources": [],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": null,
+          "previous": 19830000
+        },
+        "sources": [
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": null,
+          "previous": -2260000
+        },
+        "sources": [
+          {
+            "index": 9,
+            "id": "S1129"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2021,
+        "label": "2021-22"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 13,
+        "id": "S1171"
+      },
+      "candidates": [
+        {
+          "index": 12,
+          "id": "S1166"
+        },
+        {
+          "index": 13,
+          "id": "S1171"
+        }
+      ],
+      "decision": "Explicitly revised filing is later than all other distinct accounts.",
+      "revenue": {
+        "value": 41290000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 412.9,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": 2980000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 29.8,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": 7.21724388471785,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 41290000,
+          "reportedProfit": 2980000
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 41290000,
+          "previous": null
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": null,
+        "status": "unavailable",
+        "reason": "Current or immediately preceding financial year amount unavailable.",
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 2980000,
+          "previous": null
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2022,
+        "label": "2022-23"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 15,
+        "id": "S1204"
+      },
+      "candidates": [
+        {
+          "index": 15,
+          "id": "S1204"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 63800000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 6.38,
+          "unitMultiplier": 10000000
+        },
+        "sources": [
+          {
+            "index": 15,
+            "id": "S1204"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": 5400000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 0.54,
+          "unitMultiplier": 10000000
+        },
+        "sources": [
+          {
+            "index": 15,
+            "id": "S1204"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": 8.463949843260188,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 63800000,
+          "reportedProfit": 5400000
+        },
+        "sources": [
+          {
+            "index": 15,
+            "id": "S1204"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": 54.51683216275127,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 63800000,
+          "previous": 41290000
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          },
+          {
+            "index": 15,
+            "id": "S1204"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfitGrowth": {
+        "value": 81.20805369127517,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 5400000,
+          "previous": 2980000
+        },
+        "sources": [
+          {
+            "index": 13,
+            "id": "S1171"
+          },
+          {
+            "index": 15,
+            "id": "S1204"
+          }
+        ],
+        "warningIds": []
+      }
+    },
+    {
+      "year": {
+        "start": 2023,
+        "label": "2023-24"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 17,
+        "id": "S1239"
+      },
+      "candidates": [
+        {
+          "index": 17,
+          "id": "S1239"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 891000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 8.91,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 17,
+            "id": "S1239"
+          }
+        ],
+        "warningIds": [
+          "issue-10"
+        ]
+      },
+      "reportedProfit": {
+        "value": 77000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 0.77,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 17,
+            "id": "S1239"
+          }
+        ],
+        "warningIds": [
+          "issue-10"
+        ]
+      },
+      "profitMargin": {
+        "value": 8.641975308641975,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 891000,
+          "reportedProfit": 77000
+        },
+        "sources": [
+          {
+            "index": 17,
+            "id": "S1239"
+          }
+        ],
+        "warningIds": [
+          "issue-10"
+        ]
+      },
+      "revenueGrowth": {
+        "value": -98.60344827586206,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 891000,
+          "previous": 63800000
+        },
+        "sources": [
+          {
+            "index": 15,
+            "id": "S1204"
+          },
+          {
+            "index": 17,
+            "id": "S1239"
+          }
+        ],
+        "warningIds": [
+          "issue-8",
+          "issue-10"
+        ]
+      },
+      "reportedProfitGrowth": {
+        "value": -98.57407407407408,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 77000,
+          "previous": 5400000
+        },
+        "sources": [
+          {
+            "index": 15,
+            "id": "S1204"
+          },
+          {
+            "index": 17,
+            "id": "S1239"
+          }
+        ],
+        "warningIds": [
+          "issue-10"
+        ]
+      }
+    },
+    {
+      "year": {
+        "start": 2024,
+        "label": "2024-25"
+      },
+      "status": "reported",
+      "selected": {
+        "index": 18,
+        "id": "S1266"
+      },
+      "candidates": [
+        {
+          "index": 18,
+          "id": "S1266"
+        }
+      ],
+      "decision": "Only distinct eligible accounts filing for this reporting year.",
+      "revenue": {
+        "value": 112460000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 1124.6,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 18,
+            "id": "S1266"
+          }
+        ],
+        "warningIds": []
+      },
+      "reportedProfit": {
+        "value": 10230000,
+        "status": "available",
+        "reason": null,
+        "formula": "raw amount × unit multiplier",
+        "inputs": {
+          "rawAmount": 102.3,
+          "unitMultiplier": 100000
+        },
+        "sources": [
+          {
+            "index": 18,
+            "id": "S1266"
+          }
+        ],
+        "warningIds": []
+      },
+      "profitMargin": {
+        "value": 9.096567668504358,
+        "status": "available",
+        "reason": null,
+        "formula": "reportedProfit / revenue × 100",
+        "inputs": {
+          "revenue": 112460000,
+          "reportedProfit": 10230000
+        },
+        "sources": [
+          {
+            "index": 18,
+            "id": "S1266"
+          }
+        ],
+        "warningIds": []
+      },
+      "revenueGrowth": {
+        "value": 12521.773288439956,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 112460000,
+          "previous": 891000
+        },
+        "sources": [
+          {
+            "index": 17,
+            "id": "S1239"
+          },
+          {
+            "index": 18,
+            "id": "S1266"
+          }
+        ],
+        "warningIds": [
+          "issue-9",
+          "issue-10"
+        ]
+      },
+      "reportedProfitGrowth": {
+        "value": 13185.714285714286,
+        "status": "available",
+        "reason": null,
+        "formula": "(current - previous) / previous × 100",
+        "inputs": {
+          "current": 10230000,
+          "previous": 77000
+        },
+        "sources": [
+          {
+            "index": 17,
+            "id": "S1239"
+          },
+          {
+            "index": 18,
+            "id": "S1266"
+          }
+        ],
+        "warningIds": [
+          "issue-10"
+        ]
+      }
+    }
+  ],
+  "issues": [
+    {
+      "code": "normalized_date",
+      "message": "Filing date represented in a different format.",
+      "handling": "Use ISO date for comparison while retaining the raw date.",
+      "classification": "information",
+      "sources": [
+        {
+          "index": 6,
+          "id": "S1081"
+        }
+      ],
+      "years": [
+        "2018-19"
+      ],
+      "path": "filings.6.filed",
+      "details": {
+        "rawValue": "29/10/2019"
+      },
+      "id": "issue-1"
+    },
+    {
+      "code": "duplicate_filing",
+      "classification": "confirmed",
+      "message": "Equivalent copies share a filing ID: S1081",
+      "handling": "Keep all raw copies; use one representative.",
+      "sources": [
+        {
+          "index": 6,
+          "id": "S1081"
+        },
+        {
+          "index": 7,
+          "id": "S1081"
+        }
+      ],
+      "years": [
+        "2018-19"
+      ],
+      "id": "issue-2"
+    },
+    {
+      "code": "accounts_revision",
+      "classification": "confirmed",
+      "message": "2021-22: explicit later revision selected.",
+      "handling": "Use the revised filing only; keep all earlier records.",
+      "sources": [
+        {
+          "index": 12,
+          "id": "S1166"
+        },
+        {
+          "index": 13,
+          "id": "S1171"
+        }
+      ],
+      "years": [
+        "2021-22"
+      ],
+      "details": {
+        "selected": {
+          "index": 13,
+          "id": "S1171"
+        },
+        "superseded": [
+          {
+            "index": 12,
+            "id": "S1166"
+          }
+        ]
+      },
+      "id": "issue-3"
+    },
+    {
+      "code": "missing_accounts",
+      "classification": "confirmed",
+      "message": "2020-21: accounts unavailable in the supplied dataset.",
+      "handling": "Show a gap; do not treat it as zero or evidence of non-compliance.",
+      "sources": [
+        {
+          "index": 9,
+          "id": "S1129"
+        },
+        {
+          "index": 12,
+          "id": "S1166"
+        }
+      ],
+      "years": [
+        "2020-21"
+      ],
+      "details": {
+        "observedFirstYear": 2016,
+        "observedLastYear": 2024
+      },
+      "id": "issue-4"
+    },
+    {
+      "code": "unsorted_filings",
+      "classification": "confirmed",
+      "message": "Filing dates are not in chronological input order.",
+      "handling": "Sort a derived timeline by filing date, not by source order.",
+      "sources": [
+        {
+          "index": 9,
+          "id": "S1129"
+        },
+        {
+          "index": 10,
+          "id": "S1130"
+        },
+        {
+          "index": 11,
+          "id": "S1131"
+        },
+        {
+          "index": 14,
+          "id": "S1190"
+        }
+      ],
+      "years": [],
+      "id": "issue-5"
+    },
+    {
+      "code": "mixed_units",
+      "classification": "information",
+      "message": "Accounts use multiple supported monetary units.",
+      "handling": "Normalize to INR before calculation; preserve original amounts and units.",
+      "sources": [
+        {
+          "index": 1,
+          "id": "S1014"
+        },
+        {
+          "index": 3,
+          "id": "S1042"
+        },
+        {
+          "index": 6,
+          "id": "S1081"
+        },
+        {
+          "index": 7,
+          "id": "S1081"
+        },
+        {
+          "index": 9,
+          "id": "S1129"
+        },
+        {
+          "index": 12,
+          "id": "S1166"
+        },
+        {
+          "index": 13,
+          "id": "S1171"
+        },
+        {
+          "index": 15,
+          "id": "S1204"
+        },
+        {
+          "index": 17,
+          "id": "S1239"
+        },
+        {
+          "index": 18,
+          "id": "S1266"
+        }
+      ],
+      "years": [
+        "2016-17",
+        "2017-18",
+        "2018-19",
+        "2019-20",
+        "2021-22",
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      "details": {
+        "units": [
+          "rupees",
+          "lakhs",
+          "crores"
+        ]
+      },
+      "id": "issue-6"
+    },
+    {
+      "code": "loan_chronology",
+      "classification": "suspected",
+      "message": "A repayment filing predates a registration filing with matching lender and amount.",
+      "handling": "Loan identity is unverified; preserve both events and do not infer outstanding debt.",
+      "sources": [
+        {
+          "index": 14,
+          "id": "S1190"
+        },
+        {
+          "index": 8,
+          "id": "S1102"
+        }
+      ],
+      "years": [],
+      "id": "issue-7"
+    },
+    {
+      "code": "extreme_revenue_change",
+      "classification": "suspected",
+      "message": "2022-23 → 2023-24: extreme reported revenue change.",
+      "handling": "Keep the figures and flag the comparison for verification.",
+      "sources": [
+        {
+          "index": 15,
+          "id": "S1204"
+        },
+        {
+          "index": 17,
+          "id": "S1239"
+        }
+      ],
+      "years": [
+        "2022-23",
+        "2023-24"
+      ],
+      "details": {
+        "ratio": 0.01396551724137931,
+        "threshold": 10,
+        "previousINR": 63800000,
+        "currentINR": 891000
+      },
+      "id": "issue-8"
+    },
+    {
+      "code": "extreme_revenue_change",
+      "classification": "suspected",
+      "message": "2023-24 → 2024-25: extreme reported revenue change.",
+      "handling": "Keep the figures and flag the comparison for verification.",
+      "sources": [
+        {
+          "index": 17,
+          "id": "S1239"
+        },
+        {
+          "index": 18,
+          "id": "S1266"
+        }
+      ],
+      "years": [
+        "2023-24",
+        "2024-25"
+      ],
+      "details": {
+        "ratio": 126.21773288439955,
+        "threshold": 10,
+        "previousINR": 891000,
+        "currentINR": 112460000
+      },
+      "id": "issue-9"
+    },
+    {
+      "code": "suspected_unit_anomaly",
+      "classification": "suspected",
+      "message": "2023-24: extreme change and reversal with similar reported profit margins.",
+      "handling": "Possible unit/scale inconsistency, not proof. Preserve the reported amounts and flag affected calculations.",
+      "sources": [
+        {
+          "index": 15,
+          "id": "S1204"
+        },
+        {
+          "index": 17,
+          "id": "S1239"
+        },
+        {
+          "index": 18,
+          "id": "S1266"
+        }
+      ],
+      "years": [
+        "2022-23",
+        "2023-24",
+        "2024-25"
+      ],
+      "details": {
+        "candidateYear": "2023-24",
+        "leftRatio": 0.01396551724137931,
+        "rightRatio": 126.21773288439955,
+        "margins": [
+          8.463949843260188,
+          8.641975308641975,
+          9.096567668504358
+        ],
+        "threshold": 10,
+        "marginSimilarityPoints": 2
+      },
+      "id": "issue-10"
+    }
+  ],
+  "options": {
+    "revenueChangeFactor": 10,
+    "marginSimilarityPoints": 2
+  }
+}

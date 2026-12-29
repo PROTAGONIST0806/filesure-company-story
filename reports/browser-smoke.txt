@@ -1,0 +1,16 @@
+PASS: Sample load, corrected revenue growth, both chart paths and desktop width
+PASS: Chart hover tooltip and click-to-calculation evidence
+PASS: Display unit selector updates financial table
+PASS: Financial formulas, normalized operands, raw record, back and Escape
+PASS: Timeline event filtering, sort and pagination
+PASS: Quality classification filter and source-linked evidence
+PASS: Source search preserves both original duplicates
+PASS: Malformed upload displays error and retains last dataset
+PASS: Valid empty dataset has explicit empty state
+PASS: Independent dataset, invalid record tolerance, real zero and undefined growth
+PASS: 10,000-record browser upload and paginated rendering
+PASS: Reset restores sample and resets filters
+PASS: 390px mobile: no page overflow, usable chart/table and evidence dialog
+PASS: 320px narrow viewport: no page overflow
+PASS: No uncaught browser JavaScript errors
+15 browser smoke checks passed.

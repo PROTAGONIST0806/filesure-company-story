@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> filesure-company-story@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 652 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                        0.82 kB │ gzip:   0.46 kB
+dist/assets/data.worker-XpapFrOj.js  109.37 kB
+dist/assets/index-CCDRaPT8.css        24.80 kB │ gzip:   6.11 kB
+dist/assets/index-DScCx0d8.js         50.35 kB │ gzip:  14.77 kB
+dist/assets/react-CebZXUtL.js        223.65 kB │ gzip:  69.41 kB
+dist/assets/charts-ClbPbox7.js       448.22 kB │ gzip: 128.20 kB
+✓ built in 3.71s

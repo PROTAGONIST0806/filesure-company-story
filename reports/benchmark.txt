@@ -1,0 +1,8 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> filesure-company-story@0.1.0 benchmark
+> vite-node scripts/benchmark.ts
+
+{"records":1000,"milliseconds":67.7,"processed":1000,"years":10,"issues":0}
+{"records":10000,"milliseconds":443.8,"processed":10000,"years":10,"issues":0}
+{"records":50000,"milliseconds":1094.7,"processed":50000,"years":10,"issues":0}
